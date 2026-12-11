@@ -25,6 +25,13 @@ The SDKs require a minimum deployment target of 15.1+ on iOS. Note that you migh
 +platform :ios, '15.1'
 ```
 
+On iOS, the native Vital iOS SDK is pulled in through Swift Package Manager (via React Native's `spm_dependency` CocoaPods helper), rather than as CocoaPods pods. This requires:
+
+- React Native 0.75 or later
+- Xcode 16.3 or later
+
+`@tryvital/vital-health-react-native` and `@tryvital/vital-devices-react-native` require `@tryvital/vital-core-react-native` to be installed as well.
+
 ### Building the example app
 
 The Vital React Native Example app is built using Expo 54 through Expo Prebuild.
