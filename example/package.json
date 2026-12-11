@@ -13,26 +13,26 @@
     "@expo/vector-icons": "^15.0.3",
     "@react-navigation/native": "^7.1.14",
     "@react-navigation/native-stack": "^6.9.17",
-    "@tryvital/vital-core-react-native": "file:../lib/tryvital-vital-core-react-native-ee611c93-6.0.4.tgz",
-    "@tryvital/vital-devices-react-native": "file:../lib/tryvital-vital-devices-react-native-ee611c93-6.0.4.tgz",
-    "@tryvital/vital-health-react-native": "file:../lib/tryvital-vital-health-react-native-ee611c93-6.0.4.tgz",
+    "@tryvital/vital-core-react-native": "file:../lib/tryvital-vital-core-react-native-3ec8fbb9-6.0.5.tgz",
+    "@tryvital/vital-devices-react-native": "file:../lib/tryvital-vital-devices-react-native-3ec8fbb9-6.0.5.tgz",
+    "@tryvital/vital-health-react-native": "file:../lib/tryvital-vital-health-react-native-3ec8fbb9-6.0.5.tgz",
     "@tryvital/vital-node": "^3.1.544",
     "events": "^1.1.1",
-    "expo": "^54.0.0",
-    "expo-build-properties": "~1.0.10",
-    "expo-dev-client": "~6.0.20",
-    "expo-font": "~14.0.11",
+    "expo": "^58.0.0",
+    "expo-build-properties": "~58.0.12",
+    "expo-dev-client": "~58.0.22",
+    "expo-font": "~58.0.12",
     "native-base": "^3.4.28",
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "react-native": "0.81.5",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
     "react-native-dialog": "^9.3.0",
     "react-native-permissions": "^3.6.1",
-    "react-native-safe-area-context": "~5.6.0",
-    "react-native-screens": "~4.16.0",
-    "react-native-svg": "15.12.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.0",
     "react-native-url-polyfill": "^1.3.0",
-    "react-native-webview": "13.15.0",
+    "react-native-webview": "14.0.1",
     "readable-stream": "^1.0.33",
     "stream-browserify": "^1.0.0"
   },
@@ -42,12 +42,12 @@
     "@babel/preset-typescript": "7.12.7",
     "@babel/runtime": "^7.25.0",
     "@tsconfig/react-native": "^2.0.2",
-    "@types/react": "~19.1.10",
+    "@types/react": "~19.3.0",
     "@typescript-eslint/eslint-plugin": "^5.37.0",
     "@typescript-eslint/parser": "^5.37.0",
-    "babel-preset-expo": "~54.0.10",
+    "babel-preset-expo": "~58.0.0",
     "eslint": "^7.32.0",
-    "typescript": "^5.4.0"
+    "typescript": "~6.0.3"
   },
   "jest": {
     "preset": "react-native",
@@ -78,7 +78,6 @@
     "node": ">=20.19.4"
   },
   "resolutions": {
-    "@tryvital/vital-core-react-native": "file:../lib/tryvital-vital-core-react-native-ee611c93-6.0.4.tgz",
     "postcss": "^8.5.18",
     "**/xcode/uuid": "^11.1.1",
     "**/@expo/cli/glob": "^14.0.2",
@@ -88,6 +87,7 @@
     "**/@expo/metro-config/glob": "^14.0.2",
     "**/@expo/cli/minimatch": "^11.0.1",
     "**/@expo/fingerprint/minimatch": "^11.0.1",
-    "**/@expo/metro-config/minimatch": "^11.0.1"
+    "**/@expo/metro-config/minimatch": "^11.0.1",
+    "@tryvital/vital-core-react-native": "file:../lib/tryvital-vital-core-react-native-3ec8fbb9-6.0.5.tgz"
   }
 }
