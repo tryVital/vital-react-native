@@ -17,7 +17,6 @@ buildscript {
   }
 
   dependencies {
-    classpath 'com.android.tools.build:gradle:3.5.3'
     // noinspection DifferentKotlinGradleVersion
     classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
     classpath "com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:$ksp_version"
@@ -140,7 +139,7 @@ repositories {
 }
 
 def kotlin_version = getExtOrDefault('kotlinVersion')
-def vital_sdk_version = '5.0.6'
+def vital_sdk_version = '5.1.0'
 
 dependencies {
   ksp "com.squareup.moshi:moshi-kotlin-codegen:1.13.0"
