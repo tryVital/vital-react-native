@@ -41,6 +41,7 @@
   ],
   "repository": "https://github.com/tryVital/vital-health-react-native",
   "author": "Vital",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/tryVital/vital-health-react-native/issues"
   },

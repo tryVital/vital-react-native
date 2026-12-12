@@ -39,6 +39,7 @@
   ],
   "repository": "https://github.com/tryVital/vital-devices-react-native",
   "author": "Vital",
+  "license": "SEE LICENSE IN LICENSE",
   "bugs": {
     "url": "https://github.com/tryVital/vital-devices-react-native/issues"
   },
